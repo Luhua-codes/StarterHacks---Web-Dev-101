@@ -1,0 +1,60 @@
+body {
+  height: 100vh;
+  background-color: LavenderBlush;
+}
+
+.page-container {
+  display: flex;
+  height: 100%;
+}
+
+.sidebar {
+  /* for layout */
+  width: 350px;
+  height: 100%;
+  overflow: hidden; /*makes scrolling not work in sidebar*/
+
+  /* for styling */
+  padding: 1em;
+  text-align: center;
+  border: 5px inset plum;
+  background-color: #f8f9fa;
+}
+
+.main-content {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+
+.sidebar-image {
+  width: 100%;
+}
+
+.badge-development {
+  background-color: rgb(191, 40, 97);
+  color: white;
+}
+
+.badge-design {
+  background-color: rgb(47, 65, 120);
+  color: white;
+}
+
+.badge-business {
+  background-color: rbg(83, 140, 38);
+  color: white;
+}
+
+.card-img-top {
+  width: 50%;
+  border: 5px groove plum;
+  /*background-image: "https://wallpaperaccess.com/full/39632.jpg";*/
+}
+.card {
+  background-color: grey;
+  color: black;
+}
+.badge {
+  float: right;
+}
